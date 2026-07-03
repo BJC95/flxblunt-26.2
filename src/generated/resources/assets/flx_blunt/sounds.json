@@ -1,0 +1,14 @@
+{
+  "smoke": {
+    "sounds": [
+      "flx_blunt:smoke_1",
+      "flx_blunt:smoke_2",
+      "flx_blunt:smoke_3",
+      "flx_blunt:smoke_4",
+      "flx_blunt:smoke_5",
+      "flx_blunt:smoke_6",
+      "flx_blunt:smoke_7"
+    ],
+    "subtitle": "sounds.flx_blunt.smoke"
+  }
+}
